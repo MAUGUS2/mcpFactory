@@ -1,0 +1,25 @@
+{
+  "id": "note_sample07",
+  "title": "Rust 1.75 Async fn in Traits Stabilization",
+  "content": "Rust 1.75, released in December 2023, marked a significant milestone with the stabilization of async functions in traits, a long-awaited feature for the Rust async ecosystem. This feature allows traits to define async methods directly without requiring complex workarounds with boxed futures. The implementation uses return position impl Trait (RPIT) and includes support for async methods in dyn traits when Send bounds are explicit. Key limitations include no support for async methods in object-safe traits and some restrictions around generic parameters. The feature enables cleaner async trait definitions for database connections, HTTP clients, and other async abstractions. Alongside async fn in traits, Rust 1.75 introduced improvements to the compiler's type inference, better error messages for lifetime issues, and enhanced const evaluation capabilities. The release also included security fixes and performance improvements in the standard library.",
+  "type": "reference",
+  "tags": [
+    "rust",
+    "async",
+    "traits",
+    "programming",
+    "language-features"
+  ],
+  "created_at": "2024-12-02 15:30:00",
+  "updated_at": "2024-12-02 15:30:00",
+  "references": [
+    "https://blog.rust-lang.org/2023/12/28/Rust-1.75.0.html",
+    "https://rust-lang.github.io/rfcs/3185-static-async-fn-in-trait.html",
+    "https://github.com/rust-lang/rust/releases/tag/1.75.0"
+  ],
+  "metadata": {
+    "difficulty": "intermediate",
+    "estimated_reading_time": 4,
+    "source": "rust_foundation"
+  }
+}

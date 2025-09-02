@@ -1,0 +1,26 @@
+{
+  "id": "note_sample10",
+  "title": "NIST Post-Quantum Cryptography Standards (2024)",
+  "content": "In August 2024, the National Institute of Standards and Technology (NIST) released the first set of post-quantum cryptography standards to protect against future quantum computer attacks. The standardized algorithms include CRYSTALS-Kyber for general encryption (FIPS 203), CRYSTALS-Dilithium for digital signatures (FIPS 204), and SPHINCS+ as an alternative digital signature scheme (FIPS 205). These algorithms are based on mathematical problems believed to be difficult for both classical and quantum computers to solve, including lattice-based cryptography and hash-based signatures. The standards address the threat posed by cryptographically relevant quantum computers (CRQCs) that could break current RSA, ECC, and ECDSA cryptographic systems. Implementation recommendations include hybrid approaches during the transition period, combining classical and post-quantum algorithms. Major technology companies including IBM, Google, and Microsoft have begun implementing these standards in their products and services.",
+  "type": "concept",
+  "tags": [
+    "post-quantum",
+    "cryptography",
+    "nist",
+    "security",
+    "quantum-computing"
+  ],
+  "created_at": "2024-12-03 14:20:00",
+  "updated_at": "2024-12-03 14:20:00",
+  "references": [
+    "https://csrc.nist.gov/Projects/post-quantum-cryptography",
+    "https://doi.org/10.6028/NIST.FIPS.203",
+    "https://doi.org/10.6028/NIST.FIPS.204",
+    "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+  ],
+  "metadata": {
+    "difficulty": "advanced",
+    "estimated_reading_time": 6,
+    "source": "nist_official"
+  }
+}

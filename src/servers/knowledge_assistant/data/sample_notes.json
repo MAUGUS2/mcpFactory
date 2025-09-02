@@ -1,0 +1,112 @@
+[
+  {
+    "id": "note_sample01",
+    "title": "Model Context Protocol (MCP) - Anthropic's New Standard",
+    "content": "The Model Context Protocol (MCP) is an open standard introduced by Anthropic in November 2024 to enable secure connections between AI applications and data sources. MCP addresses the problem of AI assistants being isolated from data by providing a universal protocol for connecting language models to various external tools and databases. The protocol supports bidirectional communication, allowing servers to ask questions back to clients. Key components include: MCP Hosts (AI applications like Claude Desktop), MCP Clients (implemented within hosts), and MCP Servers (provide tools, resources, and prompts). The protocol uses JSON-RPC for communication and supports multiple transport methods including HTTP with Server-Sent Events and stdio. As of December 2024, over 40 MCP servers have been published by the community.",
+    "type": "concept",
+    "tags": ["mcp", "anthropic", "protocol", "ai", "language-models"],
+    "created_at": "2024-12-01T10:00:00",
+    "updated_at": "2024-12-01T10:00:00",
+    "references": ["https://modelcontextprotocol.io/", "https://github.com/modelcontextprotocol", "https://www.anthropic.com/news/model-context-protocol"],
+    "metadata": {"difficulty": "intermediate", "estimated_reading_time": 4, "source": "official_docs"}
+  },
+  {
+    "id": "note_sample02",
+    "title": "Python 3.12 New Features and Performance Improvements",
+    "content": "Python 3.12, released in October 2023, introduced significant performance improvements and new language features. Key enhancements include: Per-interpreter Global Interpreter Lock (GIL) for better multi-threading, improved error messages with more precise traceback information, and the new f-string debugging syntax. The pathlib module received updates with new methods like Path.walk(). Type hinting improvements include the @override decorator and support for generic type aliases using the 'type' statement. Performance improvements include up to 11% faster startup times and optimized frame objects. The dis module now provides better disassembly output. New security features include stricter SSL defaults and improved random number generation. The release also deprecates several older features scheduled for removal in Python 3.14.",
+    "type": "reference",
+    "tags": ["python", "python312", "programming", "performance", "features"],
+    "created_at": "2024-12-01T11:30:00",
+    "updated_at": "2024-12-01T11:30:00",
+    "references": ["https://docs.python.org/3/whatsnew/3.12.html", "https://peps.python.org/pep-0693/", "https://realpython.com/python312-new-features/"],
+    "metadata": {"difficulty": "intermediate", "estimated_reading_time": 5, "source": "python_foundation"}
+  },
+  {
+    "id": "note_sample03",
+    "title": "HTTP/3 and QUIC Protocol Implementation",
+    "content": "HTTP/3 represents the third major version of HTTP, standardized as RFC 9114 in June 2022. Unlike HTTP/1.1 and HTTP/2 which use TCP, HTTP/3 is built on QUIC (Quick UDP Internet Connections), a transport protocol initially developed by Google in 2012. QUIC provides built-in encryption, multiplexing without head-of-line blocking, and connection migration for mobile devices. Key advantages include: reduced connection establishment time (0-RTT resumption), improved performance on unreliable networks, and better mobile experience with connection migration. Major browsers including Chrome (since version 87), Firefox (since version 88), and Safari (since version 14) support HTTP/3. Server implementations include nginx 1.25+, Apache HTTP Server 2.4.58+, and Cloudflare's global network. As of 2024, approximately 25% of websites support HTTP/3.",
+    "type": "concept",
+    "tags": ["http3", "quic", "networking", "performance", "web-standards"],
+    "created_at": "2024-12-01T14:15:00",
+    "updated_at": "2024-12-01T14:15:00",
+    "references": ["https://tools.ietf.org/html/rfc9114", "https://quicwg.org/", "https://caniuse.com/http3", "https://blog.cloudflare.com/http3-the-past-present-and-future/"],
+    "metadata": {"difficulty": "advanced", "estimated_reading_time": 6, "source": "ietf_rfc"}
+  },
+  {
+    "id": "note_sample04",
+    "title": "Kubernetes 1.29 - Major Features and Changes",
+    "content": "Kubernetes v1.29, released in December 2023 and codenamed 'Mandala', introduced 49 enhancements including 11 stable features. Notable stable graduations include ReadWriteOncePod PersistentVolume access mode, which ensures a volume is accessible by only a single pod at a time. The KMS v2 API reached stable status, providing improved key management service integration with better performance and observability. Pod scheduling readiness gates became stable, allowing external controllers to influence pod readiness. Beta features include In-place Pod resource resize, sidecar containers in Jobs, and traffic distribution for Services. The release improved Windows container support and enhanced security with the stable KMSv2 encryption. Storage improvements include expanded CSI inline volumes support. The Container Runtime Interface (CRI) was updated to v1alpha2 with better image management capabilities.",
+    "type": "reference",
+    "tags": ["kubernetes", "k8s", "containers", "orchestration", "cloud-native"],
+    "created_at": "2024-12-01T16:45:00",
+    "updated_at": "2024-12-01T16:45:00",
+    "references": ["https://kubernetes.io/blog/2023/12/13/kubernetes-v1-29-release/", "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.29.md", "https://kubernetes.io/releases/"],
+    "metadata": {"difficulty": "advanced", "estimated_reading_time": 7, "source": "kubernetes_foundation"}
+  },
+  {
+    "id": "note_sample05",
+    "title": "PostgreSQL 16 Performance and Developer Features",
+    "content": "PostgreSQL 16, released in September 2023, delivered significant performance improvements and developer-friendly features. Query performance enhancements include improved parallel query execution, better optimization for aggregate functions, and more efficient DISTINCT and ORDER BY operations. The new 'postgres_fdw' foreign data wrapper allows more efficient bulk loading from remote PostgreSQL servers. JSON functionality expanded with SQL/JSON constructors and improved JSON path expressions. Logical replication received major improvements including support for replicating from standby servers and bidirectional replication. Security enhancements include predefined roles for pg_monitor and improved SSL certificate management. The release introduced support for regular expression matching against multiple patterns simultaneously. Performance monitoring was enhanced with more detailed wait event reporting and improved EXPLAIN output.",
+    "type": "reference",
+    "tags": ["postgresql", "database", "performance", "sql", "features"],
+    "created_at": "2024-12-02T09:20:00",
+    "updated_at": "2024-12-02T09:20:00",
+    "references": ["https://www.postgresql.org/about/news/postgresql-16-released-2715/", "https://www.postgresql.org/docs/16/release-16.html", "https://wiki.postgresql.org/wiki/What%27s_new_in_PostgreSQL_16"],
+    "metadata": {"difficulty": "intermediate", "estimated_reading_time": 5, "source": "postgresql_foundation"}
+  },
+  {
+    "id": "note_sample06",
+    "title": "WebAssembly (WASM) Component Model Specification",
+    "content": "The WebAssembly Component Model, reaching stable specification in 2024, represents a major evolution in WASM capabilities beyond the browser. The Component Model enables composition of WASM modules with well-defined interfaces, supporting multiple languages and secure inter-component communication. Key features include the WebAssembly Interface Types (WIT) for defining component interfaces, canonical ABI for data exchange between components, and world definitions that specify component capabilities. The specification enables WASM components to be language-agnostic, allowing components written in Rust, C++, JavaScript, or Python to interact seamlessly. Major implementations include wasmtime, wasm-tools, and componentize-py. Use cases span from serverless computing (Fermyon Spin, Wasmflow) to embedded systems and edge computing. The specification addresses security through capability-based access control and memory isolation between components.",
+    "type": "concept",
+    "tags": ["webassembly", "wasm", "component-model", "specification", "interoperability"],
+    "created_at": "2024-12-02T13:10:00",
+    "updated_at": "2024-12-02T13:10:00",
+    "references": ["https://github.com/WebAssembly/component-model", "https://component-model.bytecodealliance.org/", "https://www.w3.org/TR/wasm-core-2/", "https://bytecodealliance.org/articles/webassembly-component-model"],
+    "metadata": {"difficulty": "advanced", "estimated_reading_time": 6, "source": "w3c_bytecode_alliance"}
+  },
+  {
+    "id": "note_sample07",
+    "title": "Rust 1.75 Async fn in Traits Stabilization",
+    "content": "Rust 1.75, released in December 2023, marked a significant milestone with the stabilization of async functions in traits, a long-awaited feature for the Rust async ecosystem. This feature allows traits to define async methods directly without requiring complex workarounds with boxed futures. The implementation uses return position impl Trait (RPIT) and includes support for async methods in dyn traits when Send bounds are explicit. Key limitations include no support for async methods in object-safe traits and some restrictions around generic parameters. The feature enables cleaner async trait definitions for database connections, HTTP clients, and other async abstractions. Alongside async fn in traits, Rust 1.75 introduced improvements to the compiler's type inference, better error messages for lifetime issues, and enhanced const evaluation capabilities. The release also included security fixes and performance improvements in the standard library.",
+    "type": "reference",
+    "tags": ["rust", "async", "traits", "programming", "language-features"],
+    "created_at": "2024-12-02T15:30:00",
+    "updated_at": "2024-12-02T15:30:00",
+    "references": ["https://blog.rust-lang.org/2023/12/28/Rust-1.75.0.html", "https://rust-lang.github.io/rfcs/3185-static-async-fn-in-trait.html", "https://github.com/rust-lang/rust/releases/tag/1.75.0"],
+    "metadata": {"difficulty": "intermediate", "estimated_reading_time": 4, "source": "rust_foundation"}
+  },
+  {
+    "id": "note_sample08",
+    "title": "TypeScript 5.3 Import Attributes and Performance",
+    "content": "TypeScript 5.3, released in November 2023, introduced import attributes (replacing import assertions), significant performance improvements, and enhanced type checking capabilities. Import attributes provide a standardized way to specify module type information using 'with' syntax instead of 'assert', aligning with the TC39 proposal. The release delivered up to 10% faster type checking through improved incremental compilation and better caching strategies. New features include switch(true) narrowing for better type inference in complex conditional logic, and improved support for bundlers through enhanced resolution algorithms. The --verbatimModuleSyntax flag was added to ensure import/export syntax is preserved exactly as written. Interactive inlay hints were enhanced in the language service, providing better IDE support. Security improvements include stricter module resolution and enhanced type checking for dynamic imports. The release also deprecated several older configuration options and improved compatibility with Node.js ESM patterns.",
+    "type": "reference", 
+    "tags": ["typescript", "javascript", "performance", "import-attributes", "type-checking"],
+    "created_at": "2024-12-03T08:45:00",
+    "updated_at": "2024-12-03T08:45:00",
+    "references": ["https://devblogs.microsoft.com/typescript/announcing-typescript-5-3/", "https://www.typescriptlang.org/docs/handbook/release-notes/typescript-5-3.html", "https://github.com/microsoft/TypeScript/releases/tag/v5.3.0"],
+    "metadata": {"difficulty": "intermediate", "estimated_reading_time": 5, "source": "microsoft_typescript"}
+  },
+  {
+    "id": "note_sample09",
+    "title": "OpenAI GPT-4 Turbo Architecture and Capabilities",
+    "content": "GPT-4 Turbo, announced at OpenAI DevDay in November 2023, represents a significant advancement in large language model capabilities with a 128,000 token context window and knowledge cutoff updated to April 2024. The model features improved instruction following, reduced hallucinations, and better performance on complex reasoning tasks. Key technical improvements include enhanced function calling capabilities with parallel function calls, improved JSON mode for structured outputs, and better performance on coding tasks. The model supports multimodal inputs including text and images, with vision capabilities for understanding charts, graphs, and documents. Pricing was reduced by 3x for input tokens and 2x for output tokens compared to GPT-4. The model demonstrates improved performance on academic benchmarks including MMLU (Massive Multitask Language Understanding) and HumanEval for code generation. GPT-4 Turbo introduced new safety measures and alignment techniques to reduce harmful outputs.",
+    "type": "concept",
+    "tags": ["gpt4-turbo", "openai", "language-models", "ai", "llm"],
+    "created_at": "2024-12-03T10:15:00",
+    "updated_at": "2024-12-03T10:15:00",
+    "references": ["https://openai.com/blog/new-models-and-developer-products-announced-at-devday", "https://platform.openai.com/docs/models/gpt-4-and-gpt-4-turbo", "https://openai.com/research/gpt-4"],
+    "metadata": {"difficulty": "intermediate", "estimated_reading_time": 4, "source": "openai_official"}
+  },
+  {
+    "id": "note_sample10",
+    "title": "NIST Post-Quantum Cryptography Standards (2024)",
+    "content": "In August 2024, the National Institute of Standards and Technology (NIST) released the first set of post-quantum cryptography standards to protect against future quantum computer attacks. The standardized algorithms include CRYSTALS-Kyber for general encryption (FIPS 203), CRYSTALS-Dilithium for digital signatures (FIPS 204), and SPHINCS+ as an alternative digital signature scheme (FIPS 205). These algorithms are based on mathematical problems believed to be difficult for both classical and quantum computers to solve, including lattice-based cryptography and hash-based signatures. The standards address the threat posed by cryptographically relevant quantum computers (CRQCs) that could break current RSA, ECC, and ECDSA cryptographic systems. Implementation recommendations include hybrid approaches during the transition period, combining classical and post-quantum algorithms. Major technology companies including IBM, Google, and Microsoft have begun implementing these standards in their products and services.",
+    "type": "concept",
+    "tags": ["post-quantum", "cryptography", "nist", "security", "quantum-computing"],
+    "created_at": "2024-12-03T14:20:00",
+    "updated_at": "2024-12-03T14:20:00",
+    "references": ["https://csrc.nist.gov/Projects/post-quantum-cryptography", "https://doi.org/10.6028/NIST.FIPS.203", "https://doi.org/10.6028/NIST.FIPS.204", "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"],
+    "metadata": {"difficulty": "advanced", "estimated_reading_time": 6, "source": "nist_official"}
+  }
+]

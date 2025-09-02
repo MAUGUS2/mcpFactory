@@ -1,0 +1,25 @@
+{
+  "id": "note_sample05",
+  "title": "PostgreSQL 16 Performance and Developer Features",
+  "content": "PostgreSQL 16, released in September 2023, delivered significant performance improvements and developer-friendly features. Query performance enhancements include improved parallel query execution, better optimization for aggregate functions, and more efficient DISTINCT and ORDER BY operations. The new 'postgres_fdw' foreign data wrapper allows more efficient bulk loading from remote PostgreSQL servers. JSON functionality expanded with SQL/JSON constructors and improved JSON path expressions. Logical replication received major improvements including support for replicating from standby servers and bidirectional replication. Security enhancements include predefined roles for pg_monitor and improved SSL certificate management. The release introduced support for regular expression matching against multiple patterns simultaneously. Performance monitoring was enhanced with more detailed wait event reporting and improved EXPLAIN output.",
+  "type": "reference",
+  "tags": [
+    "postgresql",
+    "database",
+    "performance",
+    "sql",
+    "features"
+  ],
+  "created_at": "2024-12-02 09:20:00",
+  "updated_at": "2024-12-02 09:20:00",
+  "references": [
+    "https://www.postgresql.org/about/news/postgresql-16-released-2715/",
+    "https://www.postgresql.org/docs/16/release-16.html",
+    "https://wiki.postgresql.org/wiki/What%27s_new_in_PostgreSQL_16"
+  ],
+  "metadata": {
+    "difficulty": "intermediate",
+    "estimated_reading_time": 5,
+    "source": "postgresql_foundation"
+  }
+}
