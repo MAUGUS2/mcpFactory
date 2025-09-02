@@ -1,0 +1,25 @@
+{
+  "id": "note_sample04",
+  "title": "Kubernetes 1.29 - Major Features and Changes",
+  "content": "Kubernetes v1.29, released in December 2023 and codenamed 'Mandala', introduced 49 enhancements including 11 stable features. Notable stable graduations include ReadWriteOncePod PersistentVolume access mode, which ensures a volume is accessible by only a single pod at a time. The KMS v2 API reached stable status, providing improved key management service integration with better performance and observability. Pod scheduling readiness gates became stable, allowing external controllers to influence pod readiness. Beta features include In-place Pod resource resize, sidecar containers in Jobs, and traffic distribution for Services. The release improved Windows container support and enhanced security with the stable KMSv2 encryption. Storage improvements include expanded CSI inline volumes support. The Container Runtime Interface (CRI) was updated to v1alpha2 with better image management capabilities.",
+  "type": "reference",
+  "tags": [
+    "kubernetes",
+    "k8s",
+    "containers",
+    "orchestration",
+    "cloud-native"
+  ],
+  "created_at": "2024-12-01 16:45:00",
+  "updated_at": "2024-12-01 16:45:00",
+  "references": [
+    "https://kubernetes.io/blog/2023/12/13/kubernetes-v1-29-release/",
+    "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.29.md",
+    "https://kubernetes.io/releases/"
+  ],
+  "metadata": {
+    "difficulty": "advanced",
+    "estimated_reading_time": 7,
+    "source": "kubernetes_foundation"
+  }
+}

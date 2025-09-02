@@ -1,0 +1,26 @@
+{
+  "id": "note_sample06",
+  "title": "WebAssembly (WASM) Component Model Specification",
+  "content": "The WebAssembly Component Model, reaching stable specification in 2024, represents a major evolution in WASM capabilities beyond the browser. The Component Model enables composition of WASM modules with well-defined interfaces, supporting multiple languages and secure inter-component communication. Key features include the WebAssembly Interface Types (WIT) for defining component interfaces, canonical ABI for data exchange between components, and world definitions that specify component capabilities. The specification enables WASM components to be language-agnostic, allowing components written in Rust, C++, JavaScript, or Python to interact seamlessly. Major implementations include wasmtime, wasm-tools, and componentize-py. Use cases span from serverless computing (Fermyon Spin, Wasmflow) to embedded systems and edge computing. The specification addresses security through capability-based access control and memory isolation between components.",
+  "type": "concept",
+  "tags": [
+    "webassembly",
+    "wasm",
+    "component-model",
+    "specification",
+    "interoperability"
+  ],
+  "created_at": "2024-12-02 13:10:00",
+  "updated_at": "2024-12-02 13:10:00",
+  "references": [
+    "https://github.com/WebAssembly/component-model",
+    "https://component-model.bytecodealliance.org/",
+    "https://www.w3.org/TR/wasm-core-2/",
+    "https://bytecodealliance.org/articles/webassembly-component-model"
+  ],
+  "metadata": {
+    "difficulty": "advanced",
+    "estimated_reading_time": 6,
+    "source": "w3c_bytecode_alliance"
+  }
+}

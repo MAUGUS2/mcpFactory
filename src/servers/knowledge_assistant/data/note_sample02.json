@@ -1,0 +1,25 @@
+{
+  "id": "note_sample02",
+  "title": "Python 3.12 New Features and Performance Improvements",
+  "content": "Python 3.12, released in October 2023, introduced significant performance improvements and new language features. Key enhancements include: Per-interpreter Global Interpreter Lock (GIL) for better multi-threading, improved error messages with more precise traceback information, and the new f-string debugging syntax. The pathlib module received updates with new methods like Path.walk(). Type hinting improvements include the @override decorator and support for generic type aliases using the 'type' statement. Performance improvements include up to 11% faster startup times and optimized frame objects. The dis module now provides better disassembly output. New security features include stricter SSL defaults and improved random number generation. The release also deprecates several older features scheduled for removal in Python 3.14.",
+  "type": "reference",
+  "tags": [
+    "python",
+    "python312",
+    "programming",
+    "performance",
+    "features"
+  ],
+  "created_at": "2024-12-01 11:30:00",
+  "updated_at": "2024-12-01 11:30:00",
+  "references": [
+    "https://docs.python.org/3/whatsnew/3.12.html",
+    "https://peps.python.org/pep-0693/",
+    "https://realpython.com/python312-new-features/"
+  ],
+  "metadata": {
+    "difficulty": "intermediate",
+    "estimated_reading_time": 5,
+    "source": "python_foundation"
+  }
+}

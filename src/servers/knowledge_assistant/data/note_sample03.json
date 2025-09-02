@@ -1,0 +1,26 @@
+{
+  "id": "note_sample03",
+  "title": "HTTP/3 and QUIC Protocol Implementation",
+  "content": "HTTP/3 represents the third major version of HTTP, standardized as RFC 9114 in June 2022. Unlike HTTP/1.1 and HTTP/2 which use TCP, HTTP/3 is built on QUIC (Quick UDP Internet Connections), a transport protocol initially developed by Google in 2012. QUIC provides built-in encryption, multiplexing without head-of-line blocking, and connection migration for mobile devices. Key advantages include: reduced connection establishment time (0-RTT resumption), improved performance on unreliable networks, and better mobile experience with connection migration. Major browsers including Chrome (since version 87), Firefox (since version 88), and Safari (since version 14) support HTTP/3. Server implementations include nginx 1.25+, Apache HTTP Server 2.4.58+, and Cloudflare's global network. As of 2024, approximately 25% of websites support HTTP/3.",
+  "type": "concept",
+  "tags": [
+    "http3",
+    "quic",
+    "networking",
+    "performance",
+    "web-standards"
+  ],
+  "created_at": "2024-12-01 14:15:00",
+  "updated_at": "2024-12-01 14:15:00",
+  "references": [
+    "https://tools.ietf.org/html/rfc9114",
+    "https://quicwg.org/",
+    "https://caniuse.com/http3",
+    "https://blog.cloudflare.com/http3-the-past-present-and-future/"
+  ],
+  "metadata": {
+    "difficulty": "advanced",
+    "estimated_reading_time": 6,
+    "source": "ietf_rfc"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "note_sample08",
+  "title": "TypeScript 5.3 Import Attributes and Performance",
+  "content": "TypeScript 5.3, released in November 2023, introduced import attributes (replacing import assertions), significant performance improvements, and enhanced type checking capabilities. Import attributes provide a standardized way to specify module type information using 'with' syntax instead of 'assert', aligning with the TC39 proposal. The release delivered up to 10% faster type checking through improved incremental compilation and better caching strategies. New features include switch(true) narrowing for better type inference in complex conditional logic, and improved support for bundlers through enhanced resolution algorithms. The --verbatimModuleSyntax flag was added to ensure import/export syntax is preserved exactly as written. Interactive inlay hints were enhanced in the language service, providing better IDE support. Security improvements include stricter module resolution and enhanced type checking for dynamic imports. The release also deprecated several older configuration options and improved compatibility with Node.js ESM patterns.",
+  "type": "reference",
+  "tags": [
+    "typescript",
+    "javascript",
+    "performance",
+    "import-attributes",
+    "type-checking"
+  ],
+  "created_at": "2024-12-03 08:45:00",
+  "updated_at": "2024-12-03 08:45:00",
+  "references": [
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-5-3/",
+    "https://www.typescriptlang.org/docs/handbook/release-notes/typescript-5-3.html",
+    "https://github.com/microsoft/TypeScript/releases/tag/v5.3.0"
+  ],
+  "metadata": {
+    "difficulty": "intermediate",
+    "estimated_reading_time": 5,
+    "source": "microsoft_typescript"
+  }
+}
