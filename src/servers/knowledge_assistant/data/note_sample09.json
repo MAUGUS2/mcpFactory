@@ -1,0 +1,25 @@
+{
+  "id": "note_sample09",
+  "title": "OpenAI GPT-4 Turbo Architecture and Capabilities",
+  "content": "GPT-4 Turbo, announced at OpenAI DevDay in November 2023, represents a significant advancement in large language model capabilities with a 128,000 token context window and knowledge cutoff updated to April 2024. The model features improved instruction following, reduced hallucinations, and better performance on complex reasoning tasks. Key technical improvements include enhanced function calling capabilities with parallel function calls, improved JSON mode for structured outputs, and better performance on coding tasks. The model supports multimodal inputs including text and images, with vision capabilities for understanding charts, graphs, and documents. Pricing was reduced by 3x for input tokens and 2x for output tokens compared to GPT-4. The model demonstrates improved performance on academic benchmarks including MMLU (Massive Multitask Language Understanding) and HumanEval for code generation. GPT-4 Turbo introduced new safety measures and alignment techniques to reduce harmful outputs.",
+  "type": "concept",
+  "tags": [
+    "gpt4-turbo",
+    "openai",
+    "language-models",
+    "ai",
+    "llm"
+  ],
+  "created_at": "2024-12-03 10:15:00",
+  "updated_at": "2024-12-03 10:15:00",
+  "references": [
+    "https://openai.com/blog/new-models-and-developer-products-announced-at-devday",
+    "https://platform.openai.com/docs/models/gpt-4-and-gpt-4-turbo",
+    "https://openai.com/research/gpt-4"
+  ],
+  "metadata": {
+    "difficulty": "intermediate",
+    "estimated_reading_time": 4,
+    "source": "openai_official"
+  }
+}
